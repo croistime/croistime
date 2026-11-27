@@ -7,7 +7,7 @@
   <tr>
     <th align="left">$\color{845e2f}{\text{ havie / ask ⠀ ⠀s ⠀⠀ she it pref}}$<br> 
     $\color{845e2f}{\text{⠀⠀⠀ ⠀ 7teen⠀,⠀-15 iwc}}$<br>
-    $\color{845e2f}{\text{hi}}$<br>
+    $\color{684020}{\text{hi}}$<br>
     $\color{845e2f}{\text{hi}}$<br>
     $\color{845e2f}{\text{hi}}$<br>
     $\color{845e2f}{\text{hi}}$<br>
