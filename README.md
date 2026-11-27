@@ -11,8 +11,8 @@
     $\color{bf8641}{\text{ ⠀⠀   croi ﹠ tk kin ﹐ dbls ok}}$<br>
     $\color{845e2f}{\text{ genderfloren⠀lesbian⠀aroace}}$<br>
     $\color{bf8641}{\text{ ⠀ ⠀ no dni⠀⠀⫶⠀⠀c+h freely}}$<br>
-    $\color{845e2f}{\text{hi}}$<br>
-    $\color{845e2f}{\text{hi}}$<br></th>
+    $\color{845e2f}{\text{⠀estj⠀lie-ni⠀sx/sp⠀6w7⠀648}}$<br>
+    $\color{bf8641}{\text{ ⠀ ⠀ levf³³²³⠀melchol⠀rluai}}$<br></th>
     <th><img src="https://files.catbox.moe/87qqcd.gif" width="200" alt="me lol"></th>
   </tr>
   <tr>
