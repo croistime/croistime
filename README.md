@@ -1,4 +1,6 @@
 <div align="center">
+  
+![](https://hits.sh/github.com/croistime/croistime.svg?style=flat-square&label=tbd%20employees&extraCount=899&color=d88a0d&labelColor=845e2f)
 
 <table>
   <tr>
