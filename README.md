@@ -11,12 +11,20 @@
     hi<br>
     hi<br>
     hi<br>
+    hi<br>
     hi<br></th>
     <th><img src="https://files.catbox.moe/87qqcd.gif" width="200" alt="me lol"></th>
   </tr>
   <tr>
     <td><img src="https://files.catbox.moe/gox7d7.gif" width="200" alt="the other me"></td>
-    <td>lelelelelelel</td>
+    <th align="left">hello.<br> 
+    hi<br>
+    hi<br>
+    hi<br>
+    hi<br>
+    hi<br>
+    hi<br>
+    hi<br></th>
   </tr>
   <tr>
     <th colspan="2">$\color{d88a0d}{\text{❝⠀}}$ $\color{dbb220}{\text{Boooring⠀}}$ $\color{d88a0d}{\text{. . .⠀Let⠀}}$ $\color{dbb220}{\text{us⠀}}$ $\color{d88a0d}{\text{travel⠀elsewhere⠀.⠀❞}}$</th>
