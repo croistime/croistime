@@ -2,7 +2,7 @@
 
 <table>
   <tr>
-    <th colspan="2">$\color{0094a8}{\text{dessa copinglink ♡ doubles iwc}}$</th>
+    <th colspan="2">$\color{d88a0d}{\text{gaygay}}$</th>
   </tr>
   <tr>
     <th>guguguguguguguguug</th>
