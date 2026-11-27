@@ -2,7 +2,7 @@
 
 <table>
   <tr>
-    <th colspan="2">$\color{d88a0d}{\text{Let's restore time , together !}}$</th>
+    <th colspan="2">$\color{d88a0d}{\text{❝⠀Absolutely⠀no⠀one⠀must⠀mess⠀with⠀the⠀timeline⠀!⠀❞}}$</th>
   </tr>
   <tr>
     <th>guguguguguguguguug</th>
@@ -13,7 +13,7 @@
     <td>lelelelelelel</td>
   </tr>
   <tr>
-    <th colspan="2">Second section</th>
+    <th colspan="2">$\color{d88a0d}{\text{❝⠀Boooring⠀. . .⠀Let⠀us⠀travel⠀elsewhere⠀.⠀❞}}$</th>
   </tr>
 </table>
 
