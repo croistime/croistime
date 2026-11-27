@@ -2,7 +2,7 @@
 
 <table>
   <tr>
-    <th colspan="2">$\color{d88a0d}{\text{gaygay}}$</th>
+    <th colspan="2">$\color{d88a0d}{\text{Let's restore time , together !}}$</th>
   </tr>
   <tr>
     <th>guguguguguguguguug</th>
