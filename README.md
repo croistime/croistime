@@ -5,26 +5,26 @@
     <th colspan="2">$\color{d88a0d}{\text{❝⠀Absolutely}}$ $\color{dbb220}{\text{⠀no⠀one⠀}}$ $\color{d88a0d}{\text{must⠀mess⠀with⠀the⠀timeline⠀!⠀❞}}$</th>
   </tr>
   <tr>
-    <th align="left">hello.<br> 
-    hi<br>
-    hi<br>
-    hi<br>
-    hi<br>
-    hi<br>
-    hi<br>
-    hi<br></th>
+    <th align="left">$\color{845e2f}{\text{hi}}$<br> 
+    $\color{845e2f}{\text{hi}}$<br>
+    $\color{845e2f}{\text{hi}}$<br>
+    $\color{845e2f}{\text{hi}}$<br>
+    $\color{845e2f}{\text{hi}}$<br>
+    $\color{845e2f}{\text{hi}}$<br>
+    $\color{845e2f}{\text{hi}}$<br>
+    $\color{845e2f}{\text{hi}}$<br></th>
     <th><img src="https://files.catbox.moe/87qqcd.gif" width="200" alt="me lol"></th>
   </tr>
   <tr>
     <td><img src="https://files.catbox.moe/gox7d7.gif" width="200" alt="the other me"></td>
-    <th align="left">hello.<br> 
-    hi<br>
-    hi<br>
-    hi<br>
-    hi<br>
-    hi<br>
-    hi<br>
-    hi<br></th>
+    <th align="left">$\color{845e2f}{\text{hi}}$<br> 
+    $\color{845e2f}{\text{hi}}$<br>
+    $\color{845e2f}{\text{hi}}$<br>
+    $\color{845e2f}{\text{hi}}$<br>
+    $\color{845e2f}{\text{hi}}$<br>
+    $\color{845e2f}{\text{hi}}$<br>
+    $\color{845e2f}{\text{hi}}$<br>
+    $\color{845e2f}{\text{hi}}$<br></th>
   </tr>
   <tr>
     <th colspan="2">$\color{d88a0d}{\text{❝⠀}}$ $\color{dbb220}{\text{Boooring⠀}}$ $\color{d88a0d}{\text{. . .⠀Let⠀}}$ $\color{dbb220}{\text{us⠀}}$ $\color{d88a0d}{\text{travel⠀elsewhere⠀.⠀❞}}$</th>
