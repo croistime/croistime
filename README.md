@@ -23,8 +23,8 @@
     $\color{845e2f}{\text{utdr⠀-}}$ $\color{bf8641}{\text{⠀the mikes ﹠ spamtenna}}$<br>
     $\color{845e2f}{\text{typology⠀-}}$ $\color{bf8641}{\text{⠀mainly py ﹠ socio}}$<br>
     $\color{845e2f}{\text{dw⠀-}}$ $\color{bf8641}{\text{⠀ghostsibs ﹠ the lethals}}$<br>
-    $\color{bf8641}{\text{·⠀}}$ $\color{845e2f}{\text{──⠀}}$ $\color{bf8641}{\text{misc}}$ $\color{845e2f}{\text{ ⠀⫶}}$<br>
-    $\color{845e2f}{\text{[ata](https://rentry.cc/test)}}$<br></th>
+    $\color{bf8641}{\text{·⠀}}$ $\color{845e2f}{\text{──⠀}}$ $\color{bf8641}{\text{extra info}}$ $\color{845e2f}{\text{ ⠀⫶}}$<br>
+    $\color{845e2f}{\text{i dont support qwel﹠dont play dw}}$<br></th>
   </tr>
   <tr>
     <th colspan="2">$\color{d88a0d}{\text{❝⠀}}$ $\color{dbb220}{\text{Boooring⠀}}$ $\color{d88a0d}{\text{. . .⠀Let⠀}}$ $\color{dbb220}{\text{us⠀}}$ $\color{d88a0d}{\text{travel⠀elsewhere⠀.⠀❞}}$</th>
