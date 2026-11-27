@@ -3,6 +3,6 @@
 | Name | Description |
 | --- | --- |
 | test | ![](https://files.catbox.moe/87qqcd.gif) |
-| ![](https://files.catbox.moe/87qqcd.gif) | test |
+| <img src="https://files.catbox.moe/gox7d7.gif" width="200" alt="the other me"> | test |
 
 </div>
