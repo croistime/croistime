@@ -8,8 +8,8 @@
     <th align="left">$\color{845e2f}{\text{ havie / ask ⠀ ⠀⫶ ⠀⠀ she it pref}}$<br> 
     $\color{bf8641}{\text{⠀⠀⠀  ⠀7teen⠀﹐⠀-15 iwc}}$<br>
     $\color{845e2f}{\text{ bpd audhd .. please be patient}}$<br>
-    $\color{845e2f}{\text{ ⠀⠀   croi ﹠ tk kin ﹐ dbls ok}}$<br>
-    $\color{845e2f}{\text{hi}}$<br>
+    $\color{bf8641}{\text{ ⠀⠀   croi ﹠ tk kin ﹐ dbls ok}}$<br>
+    $\color{845e2f}{\text{ genderfloren⠀lesbian⠀aroace}}$<br>
     $\color{845e2f}{\text{hi}}$<br>
     $\color{845e2f}{\text{hi}}$<br>
     $\color{845e2f}{\text{hi}}$<br></th>
