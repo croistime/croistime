@@ -5,8 +5,8 @@
     <th colspan="2">$\color{d88a0d}{\text{❝⠀Absolutely}}$ $\color{dbb220}{\text{⠀no⠀one⠀}}$ $\color{d88a0d}{\text{must⠀mess⠀with⠀the⠀timeline⠀!⠀❞}}$</th>
   </tr>
   <tr>
-    <th align="left">$\color{845e2f}{\text{hi}}$<br> 
-    $\color{845e2f}{\text{hi}}$<br>
+    <th align="left">$\color{845e2f}{\text{ havie / ask ⠀ ⠀s ⠀⠀ she it pref}}$<br> 
+    $\color{845e2f}{\text{⠀⠀⠀ ⠀ 7teen⠀,⠀-15 iwc}}$<br>
     $\color{845e2f}{\text{hi}}$<br>
     $\color{845e2f}{\text{hi}}$<br>
     $\color{845e2f}{\text{hi}}$<br>
