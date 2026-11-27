@@ -10,7 +10,7 @@
     $\color{845e2f}{\text{ bpd audhd .. please be patient}}$<br>
     $\color{bf8641}{\text{ ⠀⠀   croi ﹠ tk kin ﹐ dbls ok}}$<br>
     $\color{845e2f}{\text{ genderfloren⠀lesbian⠀aroace}}$<br>
-    $\color{845e2f}{\text{hi}}$<br>
+    $\color{bf8641}{\text{ ⠀ ⠀ no dni⠀⠀⫶⠀⠀c+h freely}}$<br>
     $\color{845e2f}{\text{hi}}$<br>
     $\color{845e2f}{\text{hi}}$<br></th>
     <th><img src="https://files.catbox.moe/87qqcd.gif" width="200" alt="me lol"></th>
