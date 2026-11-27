@@ -2,11 +2,16 @@
 
 <table>
   <tr>
-    <th colspan="2" align="left">$\color{d88a0d}{\text{❝⠀Absolutely}}$ $\color{dbb220}{\text{⠀no⠀one⠀}}$ $\color{d88a0d}{\text{must⠀mess⠀with⠀the⠀timeline⠀!⠀❞}}$</th>
+    <th colspan="2">$\color{d88a0d}{\text{❝⠀Absolutely}}$ $\color{dbb220}{\text{⠀no⠀one⠀}}$ $\color{d88a0d}{\text{must⠀mess⠀with⠀the⠀timeline⠀!⠀❞}}$</th>
   </tr>
   <tr>
-    <th>hello.<br>
-    hi</th>
+    <th align="left">hello.<br> 
+    hi<br>
+    hi<br>
+    hi<br>
+    hi<br>
+    hi<br>
+    hi<br></th>
     <th><img src="https://files.catbox.moe/87qqcd.gif" width="200" alt="me lol"></th>
   </tr>
   <tr>
