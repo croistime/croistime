@@ -5,7 +5,8 @@
     <th colspan="2">$\color{d88a0d}{\text{❝⠀Absolutely}}$ $\color{dbb220}{\text{⠀no⠀one⠀}}$ $\color{d88a0d}{\text{must⠀mess⠀with⠀the⠀timeline⠀!⠀❞}}$</th>
   </tr>
   <tr>
-    <th>hello.</th>
+    <th>hello.<br>
+    hi</th>
     <th><img src="https://files.catbox.moe/87qqcd.gif" width="200" alt="me lol"></th>
   </tr>
   <tr>
