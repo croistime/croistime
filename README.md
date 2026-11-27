@@ -13,7 +13,7 @@
     <td>lelelelelelel</td>
   </tr>
   <tr>
-    <th colspan="2">$\color{d88a0d}{\text{❝⠀Boooring⠀. . .⠀Let⠀us⠀travel⠀elsewhere⠀.⠀❞}}$</th>
+    <th colspan="2">$\color{d88a0d}{\text{❝⠀}}$ $\color{dbb220}{\text{Boooring⠀}}$ $\color{d88a0d}{\text{. . .⠀Let⠀}}$ $\color{dbb220}{\text{us⠀}}$ $\color{d88a0d}{\text{travel⠀elsewhere⠀.⠀❞}}$</th>
   </tr>
 </table>
 
