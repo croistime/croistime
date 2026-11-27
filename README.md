@@ -17,9 +17,9 @@
   </tr>
   <tr>
     <td><img src="https://files.catbox.moe/gox7d7.gif" width="200" alt="the other me"></td>
-    <th align="left">$\color{845e2f}{\text{·⠀──⠀interests}}$<br> 
-    $\color{845e2f}{\text{hi}}$<br>
-    $\color{845e2f}{\text{hi}}$<br>
+    <th align="left">$\color{bf8641}{\text{·⠀}}$ $\color{845e2f}{\text{──⠀}}$ $\color{bf8641}{\text{interests}}$ $\color{845e2f}{\text{ ⠀⫶}}$<br> 
+    $\color{845e2f}{\text{cookierun⠀-}}$ $\color{bf8641}{\text{⠀tbd﹐sno﹐the dragons}}$<br>
+    $\color{845e2f}{\text{amongus⠀-}}$ $\color{bf8641}{\text{⠀show﹐vsimp﹐rodamrix}}$<br>
     $\color{845e2f}{\text{hi}}$<br>
     $\color{845e2f}{\text{hi}}$<br>
     $\color{845e2f}{\text{hi}}$<br>
